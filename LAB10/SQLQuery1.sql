@@ -1,0 +1,9 @@
+IF DB_ID('smart_parking') IS NULL
+BEGIN
+    CREATE DATABASE smart_parking;
+END
+GO
+
+ALTER LOGIN sa ENABLE;
+ALTER LOGIN sa WITH PASSWORD = N'SmartParking@123', CHECK_POLICY = OFF;
+GO
